@@ -113,7 +113,7 @@ jobs:
           echo "Start polling for alias stabilization"
 
           MAX_ATTEMPTS=30
-          DELAY_IN_SECS=10
+          DELAY_IN_SECS=20
           ATTEMPT=0
           echo "Waiting for Lambda alias stabilization"
           
